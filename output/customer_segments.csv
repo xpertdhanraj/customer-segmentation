@@ -1,0 +1,1201 @@
+customer_id,recency,frequency,monetary,cluster,segment
+CUST0001,48,11,530.44,2,Loyal Customers
+CUST0002,52,5,334.87,2,Loyal Customers
+CUST0003,54,10,653.99,2,Loyal Customers
+CUST0004,405,5,326.11,0,Hibernating
+CUST0005,328,2,74.05,0,Hibernating
+CUST0006,54,6,336.9,2,Loyal Customers
+CUST0007,40,6,335.14,2,Loyal Customers
+CUST0008,275,5,370.02,0,Hibernating
+CUST0009,24,1,16.61,3,New / Promising
+CUST0010,42,10,563.85,2,Loyal Customers
+CUST0011,340,3,111.4,0,Hibernating
+CUST0012,6,1,44.81,3,New / Promising
+CUST0013,32,10,535.92,2,Loyal Customers
+CUST0014,157,7,474.63,0,Hibernating
+CUST0015,43,6,382.35,2,Loyal Customers
+CUST0016,404,4,180.89,0,Hibernating
+CUST0017,19,26,3565.23,1,Champions
+CUST0018,18,8,436.46,2,Loyal Customers
+CUST0019,365,6,316.45,0,Hibernating
+CUST0020,29,1,40.41,3,New / Promising
+CUST0021,314,3,66.44,0,Hibernating
+CUST0022,343,5,263.67,0,Hibernating
+CUST0023,4,20,2533.28,1,Champions
+CUST0024,161,7,347.57,0,Hibernating
+CUST0025,15,36,4791.5,1,Champions
+CUST0026,23,12,597.01,2,Loyal Customers
+CUST0027,185,5,184.08,0,Hibernating
+CUST0028,13,14,911.99,2,Loyal Customers
+CUST0029,33,1,51.8,3,New / Promising
+CUST0030,33,11,533.58,2,Loyal Customers
+CUST0031,39,3,88.27,3,New / Promising
+CUST0032,16,25,3076.69,1,Champions
+CUST0033,29,1,52.83,3,New / Promising
+CUST0034,22,16,910.05,2,Loyal Customers
+CUST0035,55,6,417.86,2,Loyal Customers
+CUST0036,4,30,4045.4,1,Champions
+CUST0037,226,2,45.87,0,Hibernating
+CUST0038,59,7,357.04,2,Loyal Customers
+CUST0039,54,8,622.43,2,Loyal Customers
+CUST0040,5,24,3577.64,1,Champions
+CUST0041,23,3,120.82,3,New / Promising
+CUST0042,21,13,975.54,2,Loyal Customers
+CUST0043,369,2,99.97,0,Hibernating
+CUST0044,365,6,240.58,0,Hibernating
+CUST0045,13,29,4020.86,1,Champions
+CUST0046,174,4,291.61,0,Hibernating
+CUST0047,50,9,439.2,2,Loyal Customers
+CUST0048,16,17,2248.86,1,Champions
+CUST0049,24,16,1046.09,2,Loyal Customers
+CUST0050,38,7,391.64,2,Loyal Customers
+CUST0051,218,2,110.37,0,Hibernating
+CUST0052,18,22,3310.95,1,Champions
+CUST0053,189,5,267.54,0,Hibernating
+CUST0054,386,5,283.38,0,Hibernating
+CUST0055,254,5,318.78,0,Hibernating
+CUST0056,23,2,107.16,3,New / Promising
+CUST0057,316,4,175.84,0,Hibernating
+CUST0058,33,7,338.72,2,Loyal Customers
+CUST0059,259,2,59.9,0,Hibernating
+CUST0060,8,25,3110.11,1,Champions
+CUST0061,5,22,2916.9,1,Champions
+CUST0062,412,3,150.97,0,Hibernating
+CUST0063,169,4,121.38,0,Hibernating
+CUST0064,154,3,80.19,0,Hibernating
+CUST0065,185,3,95.51,0,Hibernating
+CUST0066,24,2,67.92,3,New / Promising
+CUST0067,11,8,467.07,2,Loyal Customers
+CUST0068,22,6,258.98,2,Loyal Customers
+CUST0069,364,4,164.15,0,Hibernating
+CUST0070,32,2,85.81,3,New / Promising
+CUST0071,30,7,379.9,2,Loyal Customers
+CUST0072,402,2,75.11,0,Hibernating
+CUST0073,380,3,164.09,0,Hibernating
+CUST0074,16,11,732.75,2,Loyal Customers
+CUST0075,43,2,88.3,3,New / Promising
+CUST0076,33,13,774.15,2,Loyal Customers
+CUST0077,268,4,250.46,0,Hibernating
+CUST0078,270,6,326.16,0,Hibernating
+CUST0079,2,2,66.36,3,New / Promising
+CUST0080,282,3,184.69,0,Hibernating
+CUST0081,48,4,185.01,0,Hibernating
+CUST0082,29,1,50.27,3,New / Promising
+CUST0083,31,1,27.41,3,New / Promising
+CUST0084,21,12,644.58,2,Loyal Customers
+CUST0085,16,12,684.4,2,Loyal Customers
+CUST0086,329,7,350.83,0,Hibernating
+CUST0087,8,25,3940.27,1,Champions
+CUST0088,337,6,243.14,0,Hibernating
+CUST0089,394,5,169.12,0,Hibernating
+CUST0090,16,25,3662.87,1,Champions
+CUST0091,20,13,806.18,2,Loyal Customers
+CUST0092,393,4,164.1,0,Hibernating
+CUST0093,391,6,212.21,0,Hibernating
+CUST0094,51,6,393.95,2,Loyal Customers
+CUST0095,358,6,329.32,0,Hibernating
+CUST0096,16,31,5123.75,1,Champions
+CUST0097,20,7,498.48,2,Loyal Customers
+CUST0098,39,10,658.55,2,Loyal Customers
+CUST0099,32,13,947.93,2,Loyal Customers
+CUST0100,7,36,5620.3,1,Champions
+CUST0101,38,9,853.14,2,Loyal Customers
+CUST0102,354,5,291.44,0,Hibernating
+CUST0103,189,1,39.7,0,Hibernating
+CUST0104,399,3,144.11,0,Hibernating
+CUST0105,287,5,243.06,0,Hibernating
+CUST0106,53,5,315.96,2,Loyal Customers
+CUST0107,40,3,171.18,3,New / Promising
+CUST0108,20,1,16.45,3,New / Promising
+CUST0109,188,4,98.38,0,Hibernating
+CUST0110,16,11,1362.75,2,Loyal Customers
+CUST0111,17,20,3363.69,1,Champions
+CUST0112,15,16,1136.97,2,Loyal Customers
+CUST0113,160,4,159.32,0,Hibernating
+CUST0114,22,1,61.2,3,New / Promising
+CUST0115,18,28,4154.66,1,Champions
+CUST0116,27,1,74.57,3,New / Promising
+CUST0117,28,11,631.41,2,Loyal Customers
+CUST0118,13,20,2658.26,1,Champions
+CUST0119,30,12,865.2,2,Loyal Customers
+CUST0120,18,3,141.23,3,New / Promising
+CUST0121,9,10,460.53,2,Loyal Customers
+CUST0122,16,28,3465.45,1,Champions
+CUST0123,59,10,714.14,2,Loyal Customers
+CUST0124,16,16,1048.11,2,Loyal Customers
+CUST0125,256,6,350.7,0,Hibernating
+CUST0126,19,1,58.11,3,New / Promising
+CUST0127,16,19,965.94,2,Loyal Customers
+CUST0128,41,7,297.93,2,Loyal Customers
+CUST0129,5,8,499.94,2,Loyal Customers
+CUST0130,33,10,649.15,2,Loyal Customers
+CUST0131,337,8,475.08,0,Hibernating
+CUST0132,13,1,23.95,3,New / Promising
+CUST0133,46,9,467.99,2,Loyal Customers
+CUST0134,5,1,50.09,3,New / Promising
+CUST0135,26,1,51.42,3,New / Promising
+CUST0136,13,18,1022.04,2,Loyal Customers
+CUST0137,284,5,297.64,0,Hibernating
+CUST0138,54,8,320.85,2,Loyal Customers
+CUST0139,7,24,2994.24,1,Champions
+CUST0140,35,13,684.95,2,Loyal Customers
+CUST0141,382,6,306.96,0,Hibernating
+CUST0142,200,5,234.79,0,Hibernating
+CUST0143,2,24,2938.12,1,Champions
+CUST0144,202,3,173.26,0,Hibernating
+CUST0145,16,1,22.64,3,New / Promising
+CUST0146,33,8,531.56,2,Loyal Customers
+CUST0147,16,5,370.71,2,Loyal Customers
+CUST0148,37,2,155.4,3,New / Promising
+CUST0149,162,2,124.56,0,Hibernating
+CUST0150,326,6,284.72,0,Hibernating
+CUST0151,16,26,3653.95,1,Champions
+CUST0152,28,1,18.82,3,New / Promising
+CUST0153,33,16,1044.89,2,Loyal Customers
+CUST0154,271,4,254.68,0,Hibernating
+CUST0155,205,2,97.62,0,Hibernating
+CUST0156,2,1,61.86,3,New / Promising
+CUST0157,16,27,3155.91,1,Champions
+CUST0158,181,7,414.47,0,Hibernating
+CUST0159,9,22,2617.39,1,Champions
+CUST0160,19,24,3566.16,1,Champions
+CUST0161,42,2,48.0,3,New / Promising
+CUST0162,25,14,766.56,2,Loyal Customers
+CUST0163,172,5,420.35,0,Hibernating
+CUST0164,5,10,395.18,2,Loyal Customers
+CUST0165,257,8,423.21,0,Hibernating
+CUST0166,181,2,80.35,0,Hibernating
+CUST0167,190,3,164.31,0,Hibernating
+CUST0168,10,11,741.91,2,Loyal Customers
+CUST0169,244,8,459.83,0,Hibernating
+CUST0170,340,3,117.26,0,Hibernating
+CUST0171,35,17,1021.59,2,Loyal Customers
+CUST0172,26,9,580.01,2,Loyal Customers
+CUST0173,8,13,895.23,2,Loyal Customers
+CUST0174,59,11,640.68,2,Loyal Customers
+CUST0175,24,3,187.61,3,New / Promising
+CUST0176,255,8,329.71,0,Hibernating
+CUST0177,14,3,166.61,3,New / Promising
+CUST0178,16,17,953.39,2,Loyal Customers
+CUST0179,19,3,211.38,3,New / Promising
+CUST0180,30,9,375.85,2,Loyal Customers
+CUST0181,41,9,477.72,2,Loyal Customers
+CUST0182,269,6,226.29,0,Hibernating
+CUST0183,30,4,136.87,3,New / Promising
+CUST0184,194,3,226.04,0,Hibernating
+CUST0185,317,5,372.29,0,Hibernating
+CUST0186,250,4,208.34,0,Hibernating
+CUST0187,200,5,288.97,0,Hibernating
+CUST0188,43,7,459.53,2,Loyal Customers
+CUST0189,177,2,81.0,0,Hibernating
+CUST0190,404,6,330.93,0,Hibernating
+CUST0191,32,3,89.35,3,New / Promising
+CUST0192,59,8,598.58,2,Loyal Customers
+CUST0193,32,1,61.09,3,New / Promising
+CUST0194,415,5,271.9,0,Hibernating
+CUST0195,264,3,123.05,0,Hibernating
+CUST0196,6,23,3388.92,1,Champions
+CUST0197,2,30,4573.27,1,Champions
+CUST0198,32,1,16.58,3,New / Promising
+CUST0199,158,7,346.88,0,Hibernating
+CUST0200,258,4,174.93,0,Hibernating
+CUST0201,12,12,762.15,2,Loyal Customers
+CUST0202,13,6,537.77,2,Loyal Customers
+CUST0203,405,1,21.63,0,Hibernating
+CUST0204,197,5,366.28,0,Hibernating
+CUST0205,26,6,381.59,2,Loyal Customers
+CUST0206,13,1,12.84,3,New / Promising
+CUST0207,244,3,91.94,0,Hibernating
+CUST0208,35,11,634.08,2,Loyal Customers
+CUST0209,300,4,282.25,0,Hibernating
+CUST0210,3,29,4264.06,1,Champions
+CUST0211,46,11,668.39,2,Loyal Customers
+CUST0212,17,26,4000.35,1,Champions
+CUST0213,238,3,131.86,0,Hibernating
+CUST0214,397,2,183.34,0,Hibernating
+CUST0215,224,3,81.63,0,Hibernating
+CUST0216,16,1,55.61,3,New / Promising
+CUST0217,45,17,1080.81,2,Loyal Customers
+CUST0218,2,2,87.14,3,New / Promising
+CUST0219,41,6,364.64,2,Loyal Customers
+CUST0220,14,1,15.14,3,New / Promising
+CUST0221,37,9,460.16,2,Loyal Customers
+CUST0222,7,2,98.36,3,New / Promising
+CUST0223,160,4,191.15,0,Hibernating
+CUST0224,49,13,722.52,2,Loyal Customers
+CUST0225,16,9,458.24,2,Loyal Customers
+CUST0226,311,7,305.83,0,Hibernating
+CUST0227,384,4,170.72,0,Hibernating
+CUST0228,25,9,399.53,2,Loyal Customers
+CUST0229,14,27,3500.68,1,Champions
+CUST0230,10,1,27.61,3,New / Promising
+CUST0231,53,8,497.42,2,Loyal Customers
+CUST0232,55,6,399.98,2,Loyal Customers
+CUST0233,59,12,680.98,2,Loyal Customers
+CUST0234,6,32,4551.11,1,Champions
+CUST0235,13,29,4347.04,1,Champions
+CUST0236,37,3,184.31,3,New / Promising
+CUST0237,395,6,341.09,0,Hibernating
+CUST0238,21,16,902.98,2,Loyal Customers
+CUST0239,385,6,361.31,0,Hibernating
+CUST0240,313,8,359.52,0,Hibernating
+CUST0241,59,8,532.47,2,Loyal Customers
+CUST0242,352,6,362.48,0,Hibernating
+CUST0243,280,11,515.21,0,Hibernating
+CUST0244,7,27,4132.9,1,Champions
+CUST0245,50,5,253.82,2,Loyal Customers
+CUST0246,37,9,514.69,2,Loyal Customers
+CUST0247,33,10,670.28,2,Loyal Customers
+CUST0248,52,8,513.0,2,Loyal Customers
+CUST0249,33,7,563.79,2,Loyal Customers
+CUST0250,34,9,633.24,2,Loyal Customers
+CUST0251,401,3,172.81,0,Hibernating
+CUST0252,10,17,2237.64,1,Champions
+CUST0253,15,32,4397.81,1,Champions
+CUST0254,341,5,198.48,0,Hibernating
+CUST0255,300,4,194.24,0,Hibernating
+CUST0256,3,27,3874.31,1,Champions
+CUST0257,10,3,123.75,3,New / Promising
+CUST0258,358,3,154.5,0,Hibernating
+CUST0259,17,2,58.59,3,New / Promising
+CUST0260,18,28,3387.38,1,Champions
+CUST0261,35,11,635.52,2,Loyal Customers
+CUST0262,24,1,23.63,3,New / Promising
+CUST0263,12,10,684.41,2,Loyal Customers
+CUST0264,21,12,556.4,2,Loyal Customers
+CUST0265,33,8,507.46,2,Loyal Customers
+CUST0266,255,5,226.54,0,Hibernating
+CUST0267,5,4,173.97,3,New / Promising
+CUST0268,7,24,3448.78,1,Champions
+CUST0269,325,7,380.78,0,Hibernating
+CUST0270,11,1,27.97,3,New / Promising
+CUST0271,8,16,1028.51,1,Champions
+CUST0272,415,5,273.33,0,Hibernating
+CUST0273,46,8,624.81,2,Loyal Customers
+CUST0274,335,4,240.7,0,Hibernating
+CUST0275,5,1,90.87,3,New / Promising
+CUST0276,14,27,3666.55,1,Champions
+CUST0277,372,1,174.14,0,Hibernating
+CUST0278,11,12,606.69,2,Loyal Customers
+CUST0279,401,4,155.09,0,Hibernating
+CUST0280,55,10,744.85,2,Loyal Customers
+CUST0281,186,3,295.91,0,Hibernating
+CUST0282,173,4,156.71,0,Hibernating
+CUST0283,39,1,45.21,3,New / Promising
+CUST0284,41,1,58.18,3,New / Promising
+CUST0285,17,1,67.13,3,New / Promising
+CUST0286,16,8,546.08,2,Loyal Customers
+CUST0287,251,6,370.22,0,Hibernating
+CUST0288,216,5,260.39,0,Hibernating
+CUST0289,10,10,466.16,2,Loyal Customers
+CUST0290,7,22,2973.48,1,Champions
+CUST0291,7,14,936.63,2,Loyal Customers
+CUST0292,407,1,16.83,0,Hibernating
+CUST0293,2,1,18.63,3,New / Promising
+CUST0294,35,11,559.6,2,Loyal Customers
+CUST0295,164,3,69.37,0,Hibernating
+CUST0296,11,6,297.6,2,Loyal Customers
+CUST0297,15,8,432.5,2,Loyal Customers
+CUST0298,5,7,331.67,2,Loyal Customers
+CUST0299,392,4,125.55,0,Hibernating
+CUST0300,14,14,778.78,2,Loyal Customers
+CUST0301,14,12,816.89,2,Loyal Customers
+CUST0302,15,1,31.1,3,New / Promising
+CUST0303,364,2,114.47,0,Hibernating
+CUST0304,32,1,62.44,3,New / Promising
+CUST0305,26,1,54.12,3,New / Promising
+CUST0306,354,4,208.45,0,Hibernating
+CUST0307,273,3,190.25,0,Hibernating
+CUST0308,396,8,376.92,0,Hibernating
+CUST0309,239,2,88.65,0,Hibernating
+CUST0310,40,11,793.88,2,Loyal Customers
+CUST0311,390,4,121.18,0,Hibernating
+CUST0312,30,1,20.01,3,New / Promising
+CUST0313,368,3,215.09,0,Hibernating
+CUST0314,55,10,496.74,2,Loyal Customers
+CUST0315,33,2,105.19,3,New / Promising
+CUST0316,38,3,119.34,3,New / Promising
+CUST0317,8,14,1186.33,1,Champions
+CUST0318,44,1,73.51,3,New / Promising
+CUST0319,55,6,469.28,2,Loyal Customers
+CUST0320,317,4,222.81,0,Hibernating
+CUST0321,37,2,52.07,3,New / Promising
+CUST0322,6,1,20.03,3,New / Promising
+CUST0323,12,26,3841.5,1,Champions
+CUST0324,23,11,635.52,2,Loyal Customers
+CUST0325,6,18,2042.15,1,Champions
+CUST0326,252,5,180.95,0,Hibernating
+CUST0327,17,31,4014.84,1,Champions
+CUST0328,261,2,68.84,0,Hibernating
+CUST0329,29,15,942.0,2,Loyal Customers
+CUST0330,54,9,517.98,2,Loyal Customers
+CUST0331,54,12,803.24,2,Loyal Customers
+CUST0332,2,1,62.01,3,New / Promising
+CUST0333,42,9,646.07,2,Loyal Customers
+CUST0334,48,14,783.43,2,Loyal Customers
+CUST0335,209,6,472.39,0,Hibernating
+CUST0336,13,25,3072.37,1,Champions
+CUST0337,31,1,22.6,3,New / Promising
+CUST0338,27,1,60.3,3,New / Promising
+CUST0339,6,10,693.4,2,Loyal Customers
+CUST0340,412,4,146.8,0,Hibernating
+CUST0341,13,17,1036.67,2,Loyal Customers
+CUST0342,16,10,485.89,2,Loyal Customers
+CUST0343,11,1,51.0,3,New / Promising
+CUST0344,10,4,196.93,2,Loyal Customers
+CUST0345,5,6,398.29,2,Loyal Customers
+CUST0346,10,13,874.62,2,Loyal Customers
+CUST0347,271,3,167.01,0,Hibernating
+CUST0348,306,3,102.99,0,Hibernating
+CUST0349,49,5,237.34,2,Loyal Customers
+CUST0350,21,1,43.03,3,New / Promising
+CUST0351,29,2,101.71,3,New / Promising
+CUST0352,13,11,709.7,2,Loyal Customers
+CUST0353,43,9,487.02,2,Loyal Customers
+CUST0354,3,1,72.12,3,New / Promising
+CUST0355,284,4,219.23,0,Hibernating
+CUST0356,8,9,581.03,2,Loyal Customers
+CUST0357,24,14,1092.38,2,Loyal Customers
+CUST0358,31,11,615.99,2,Loyal Customers
+CUST0359,365,3,73.22,0,Hibernating
+CUST0360,181,6,392.34,0,Hibernating
+CUST0361,9,20,2574.21,1,Champions
+CUST0362,35,11,612.71,2,Loyal Customers
+CUST0363,170,5,303.15,0,Hibernating
+CUST0364,35,6,338.43,2,Loyal Customers
+CUST0365,221,1,102.24,0,Hibernating
+CUST0366,6,22,3545.82,1,Champions
+CUST0367,322,5,262.85,0,Hibernating
+CUST0368,15,14,756.02,2,Loyal Customers
+CUST0369,17,32,4765.07,1,Champions
+CUST0370,225,3,197.96,0,Hibernating
+CUST0371,5,27,3648.14,1,Champions
+CUST0372,41,1,50.02,3,New / Promising
+CUST0373,46,10,517.06,2,Loyal Customers
+CUST0374,342,2,114.39,0,Hibernating
+CUST0375,17,22,3372.28,1,Champions
+CUST0376,335,7,330.74,0,Hibernating
+CUST0377,41,1,48.73,3,New / Promising
+CUST0378,9,33,4277.39,1,Champions
+CUST0379,24,8,451.69,2,Loyal Customers
+CUST0380,4,18,2571.09,1,Champions
+CUST0381,16,1,41.7,3,New / Promising
+CUST0382,237,9,480.52,0,Hibernating
+CUST0383,27,7,608.92,2,Loyal Customers
+CUST0384,5,12,777.16,2,Loyal Customers
+CUST0385,47,13,715.74,2,Loyal Customers
+CUST0386,14,22,2750.67,1,Champions
+CUST0387,15,3,363.12,2,Loyal Customers
+CUST0388,50,9,476.74,2,Loyal Customers
+CUST0389,268,3,77.42,0,Hibernating
+CUST0390,23,9,600.45,2,Loyal Customers
+CUST0391,14,10,482.09,2,Loyal Customers
+CUST0392,41,11,567.0,2,Loyal Customers
+CUST0393,341,5,328.37,0,Hibernating
+CUST0394,4,17,2976.27,1,Champions
+CUST0395,371,4,191.35,0,Hibernating
+CUST0396,23,13,756.85,2,Loyal Customers
+CUST0397,24,7,389.77,2,Loyal Customers
+CUST0398,182,4,324.11,0,Hibernating
+CUST0399,411,2,152.99,0,Hibernating
+CUST0400,10,12,736.15,2,Loyal Customers
+CUST0401,34,15,957.3,2,Loyal Customers
+CUST0402,50,7,351.07,2,Loyal Customers
+CUST0403,10,8,408.56,2,Loyal Customers
+CUST0404,22,9,482.96,2,Loyal Customers
+CUST0405,47,10,676.5,2,Loyal Customers
+CUST0406,30,1,26.79,3,New / Promising
+CUST0407,213,4,239.35,0,Hibernating
+CUST0408,383,2,133.29,0,Hibernating
+CUST0409,34,10,682.16,2,Loyal Customers
+CUST0410,416,5,223.28,0,Hibernating
+CUST0411,15,9,378.04,2,Loyal Customers
+CUST0412,13,24,3246.92,1,Champions
+CUST0413,57,10,577.06,2,Loyal Customers
+CUST0414,10,1,61.1,3,New / Promising
+CUST0415,249,15,746.15,2,Loyal Customers
+CUST0416,179,1,43.69,0,Hibernating
+CUST0417,10,8,481.27,2,Loyal Customers
+CUST0418,16,22,2854.78,1,Champions
+CUST0419,11,13,736.71,2,Loyal Customers
+CUST0420,58,11,795.71,2,Loyal Customers
+CUST0421,18,10,670.21,2,Loyal Customers
+CUST0422,48,14,876.39,2,Loyal Customers
+CUST0423,201,5,202.56,0,Hibernating
+CUST0424,22,4,170.43,2,Loyal Customers
+CUST0425,52,9,446.14,2,Loyal Customers
+CUST0426,244,1,83.94,0,Hibernating
+CUST0427,7,9,533.51,2,Loyal Customers
+CUST0428,40,15,867.42,2,Loyal Customers
+CUST0429,9,20,2895.55,1,Champions
+CUST0430,25,7,405.16,2,Loyal Customers
+CUST0431,380,6,243.2,0,Hibernating
+CUST0432,57,12,692.75,2,Loyal Customers
+CUST0433,59,7,466.97,2,Loyal Customers
+CUST0434,274,2,141.54,0,Hibernating
+CUST0435,14,3,89.18,3,New / Promising
+CUST0436,356,6,260.06,0,Hibernating
+CUST0437,27,17,949.84,2,Loyal Customers
+CUST0438,8,11,610.66,2,Loyal Customers
+CUST0439,3,30,4020.39,1,Champions
+CUST0440,375,2,110.02,0,Hibernating
+CUST0441,370,2,73.07,0,Hibernating
+CUST0442,5,10,560.58,2,Loyal Customers
+CUST0443,391,1,63.83,0,Hibernating
+CUST0444,317,2,72.81,0,Hibernating
+CUST0445,32,9,553.39,2,Loyal Customers
+CUST0446,9,23,3282.03,1,Champions
+CUST0447,320,1,48.28,0,Hibernating
+CUST0448,350,3,93.97,0,Hibernating
+CUST0449,16,7,454.41,2,Loyal Customers
+CUST0450,34,11,570.66,2,Loyal Customers
+CUST0451,22,1,26.16,3,New / Promising
+CUST0452,3,22,2876.79,1,Champions
+CUST0453,4,19,2090.04,1,Champions
+CUST0454,15,24,3077.24,1,Champions
+CUST0455,43,7,433.78,2,Loyal Customers
+CUST0456,335,4,127.87,0,Hibernating
+CUST0457,407,1,53.9,0,Hibernating
+CUST0458,13,12,794.8,2,Loyal Customers
+CUST0459,48,14,885.17,2,Loyal Customers
+CUST0460,51,8,355.0,2,Loyal Customers
+CUST0461,54,13,672.95,2,Loyal Customers
+CUST0462,43,2,173.79,3,New / Promising
+CUST0463,43,2,148.56,3,New / Promising
+CUST0464,19,1,26.03,3,New / Promising
+CUST0465,16,6,241.73,2,Loyal Customers
+CUST0466,342,2,87.69,0,Hibernating
+CUST0467,158,5,198.2,0,Hibernating
+CUST0468,16,1,52.51,3,New / Promising
+CUST0469,37,10,590.9,2,Loyal Customers
+CUST0470,13,8,480.68,2,Loyal Customers
+CUST0471,29,1,41.41,3,New / Promising
+CUST0472,230,4,277.13,0,Hibernating
+CUST0473,2,21,2516.11,1,Champions
+CUST0474,15,21,2208.16,1,Champions
+CUST0475,57,12,761.03,2,Loyal Customers
+CUST0476,6,11,636.53,2,Loyal Customers
+CUST0477,29,1,44.13,3,New / Promising
+CUST0478,22,9,498.94,2,Loyal Customers
+CUST0479,407,5,242.51,0,Hibernating
+CUST0480,42,13,693.11,2,Loyal Customers
+CUST0481,44,1,66.38,3,New / Promising
+CUST0482,9,26,3504.76,1,Champions
+CUST0483,38,16,754.65,2,Loyal Customers
+CUST0484,44,7,313.88,2,Loyal Customers
+CUST0485,7,25,3553.61,1,Champions
+CUST0486,216,3,143.11,0,Hibernating
+CUST0487,25,2,66.47,3,New / Promising
+CUST0488,279,2,124.89,0,Hibernating
+CUST0489,305,3,155.49,0,Hibernating
+CUST0490,22,1,66.33,3,New / Promising
+CUST0491,216,5,286.62,0,Hibernating
+CUST0492,10,31,4471.25,1,Champions
+CUST0493,173,5,188.69,0,Hibernating
+CUST0494,281,4,153.05,0,Hibernating
+CUST0495,5,6,223.75,2,Loyal Customers
+CUST0496,28,1,32.31,3,New / Promising
+CUST0497,30,1,39.87,3,New / Promising
+CUST0498,381,7,384.98,0,Hibernating
+CUST0499,273,2,99.7,0,Hibernating
+CUST0500,22,15,1013.29,2,Loyal Customers
+CUST0501,43,2,82.06,3,New / Promising
+CUST0502,297,3,169.39,0,Hibernating
+CUST0503,31,1,33.75,3,New / Promising
+CUST0504,59,12,619.55,2,Loyal Customers
+CUST0505,39,1,37.83,3,New / Promising
+CUST0506,314,5,220.73,0,Hibernating
+CUST0507,29,4,172.4,2,Loyal Customers
+CUST0508,309,1,30.42,0,Hibernating
+CUST0509,37,13,653.22,2,Loyal Customers
+CUST0510,374,1,27.42,0,Hibernating
+CUST0511,19,12,681.77,2,Loyal Customers
+CUST0512,32,11,716.69,2,Loyal Customers
+CUST0513,323,6,274.38,0,Hibernating
+CUST0514,38,15,783.83,2,Loyal Customers
+CUST0515,237,2,83.12,0,Hibernating
+CUST0516,2,1,63.61,3,New / Promising
+CUST0517,37,1,27.49,3,New / Promising
+CUST0518,39,6,387.16,2,Loyal Customers
+CUST0519,331,5,197.23,0,Hibernating
+CUST0520,25,11,731.33,2,Loyal Customers
+CUST0521,10,27,4097.06,1,Champions
+CUST0522,246,3,233.63,0,Hibernating
+CUST0523,9,11,652.3,2,Loyal Customers
+CUST0524,18,20,2744.68,1,Champions
+CUST0525,41,1,18.38,3,New / Promising
+CUST0526,38,8,481.99,2,Loyal Customers
+CUST0527,321,6,301.58,0,Hibernating
+CUST0528,10,25,3561.95,1,Champions
+CUST0529,401,2,140.36,0,Hibernating
+CUST0530,9,22,3357.61,1,Champions
+CUST0531,8,12,595.29,2,Loyal Customers
+CUST0532,231,3,175.84,0,Hibernating
+CUST0533,314,5,278.34,0,Hibernating
+CUST0534,13,9,470.45,2,Loyal Customers
+CUST0535,43,10,612.27,2,Loyal Customers
+CUST0536,309,5,319.9,0,Hibernating
+CUST0537,15,15,909.57,2,Loyal Customers
+CUST0538,218,4,146.79,0,Hibernating
+CUST0539,358,6,274.37,0,Hibernating
+CUST0540,245,3,87.19,0,Hibernating
+CUST0541,53,5,236.51,2,Loyal Customers
+CUST0542,29,1,34.24,3,New / Promising
+CUST0543,11,1,17.95,3,New / Promising
+CUST0544,17,9,399.75,2,Loyal Customers
+CUST0545,17,1,24.07,3,New / Promising
+CUST0546,54,7,490.9,2,Loyal Customers
+CUST0547,356,2,81.46,0,Hibernating
+CUST0548,18,8,515.17,2,Loyal Customers
+CUST0549,196,2,145.17,0,Hibernating
+CUST0550,45,11,600.25,2,Loyal Customers
+CUST0551,12,9,606.86,2,Loyal Customers
+CUST0552,21,2,66.64,3,New / Promising
+CUST0553,26,1,22.46,3,New / Promising
+CUST0554,183,5,326.66,0,Hibernating
+CUST0555,8,1,16.74,3,New / Promising
+CUST0556,159,4,156.81,0,Hibernating
+CUST0557,171,5,192.85,0,Hibernating
+CUST0558,30,1,26.34,3,New / Promising
+CUST0559,51,9,638.87,2,Loyal Customers
+CUST0560,384,3,155.96,0,Hibernating
+CUST0561,415,2,52.18,0,Hibernating
+CUST0562,28,1,41.0,3,New / Promising
+CUST0563,324,2,109.66,0,Hibernating
+CUST0564,2,1,104.74,3,New / Promising
+CUST0565,343,1,79.73,0,Hibernating
+CUST0566,409,2,133.92,0,Hibernating
+CUST0567,58,9,512.85,2,Loyal Customers
+CUST0568,162,6,262.68,0,Hibernating
+CUST0569,29,3,94.28,3,New / Promising
+CUST0570,43,16,988.89,2,Loyal Customers
+CUST0571,183,3,147.78,0,Hibernating
+CUST0572,27,1,54.57,3,New / Promising
+CUST0573,254,1,25.61,0,Hibernating
+CUST0574,48,9,688.15,2,Loyal Customers
+CUST0575,12,22,2609.58,1,Champions
+CUST0576,36,14,783.09,2,Loyal Customers
+CUST0577,31,10,685.88,2,Loyal Customers
+CUST0578,24,1,6.7,3,New / Promising
+CUST0579,357,6,286.35,0,Hibernating
+CUST0580,214,2,93.83,0,Hibernating
+CUST0581,235,5,209.4,0,Hibernating
+CUST0582,14,6,389.92,2,Loyal Customers
+CUST0583,30,9,612.78,2,Loyal Customers
+CUST0584,343,1,91.9,0,Hibernating
+CUST0585,17,10,690.96,2,Loyal Customers
+CUST0586,16,14,1004.15,2,Loyal Customers
+CUST0587,233,4,304.56,0,Hibernating
+CUST0588,324,4,256.69,0,Hibernating
+CUST0589,8,25,3248.95,1,Champions
+CUST0590,58,9,363.2,2,Loyal Customers
+CUST0591,308,6,299.05,0,Hibernating
+CUST0592,57,8,586.78,2,Loyal Customers
+CUST0593,8,11,707.04,2,Loyal Customers
+CUST0594,21,1,48.61,3,New / Promising
+CUST0595,245,2,106.53,0,Hibernating
+CUST0596,44,15,942.71,2,Loyal Customers
+CUST0597,23,6,383.31,2,Loyal Customers
+CUST0598,9,8,625.57,2,Loyal Customers
+CUST0599,12,15,764.21,2,Loyal Customers
+CUST0600,6,28,2762.4,1,Champions
+CUST0601,21,6,316.02,2,Loyal Customers
+CUST0602,17,1,62.08,3,New / Promising
+CUST0603,393,2,99.34,0,Hibernating
+CUST0604,50,12,774.55,2,Loyal Customers
+CUST0605,229,7,498.43,0,Hibernating
+CUST0606,15,9,463.53,2,Loyal Customers
+CUST0607,357,2,66.34,0,Hibernating
+CUST0608,352,7,287.98,0,Hibernating
+CUST0609,259,4,175.71,0,Hibernating
+CUST0610,232,5,243.16,0,Hibernating
+CUST0611,289,4,267.43,0,Hibernating
+CUST0612,200,7,337.93,0,Hibernating
+CUST0613,257,5,257.89,0,Hibernating
+CUST0614,338,2,116.75,0,Hibernating
+CUST0615,218,4,239.65,0,Hibernating
+CUST0616,212,2,90.86,0,Hibernating
+CUST0617,3,26,3538.65,1,Champions
+CUST0618,40,12,565.88,2,Loyal Customers
+CUST0619,1,40,5811.9,1,Champions
+CUST0620,34,9,434.53,2,Loyal Customers
+CUST0621,9,23,3255.96,1,Champions
+CUST0622,19,10,449.72,2,Loyal Customers
+CUST0623,384,3,186.42,0,Hibernating
+CUST0624,35,6,463.33,2,Loyal Customers
+CUST0625,27,12,689.26,2,Loyal Customers
+CUST0626,208,6,238.97,0,Hibernating
+CUST0627,45,8,567.67,2,Loyal Customers
+CUST0628,10,2,100.51,3,New / Promising
+CUST0629,268,5,175.18,0,Hibernating
+CUST0630,310,5,290.15,0,Hibernating
+CUST0631,46,6,312.7,2,Loyal Customers
+CUST0632,223,1,68.52,0,Hibernating
+CUST0633,13,27,3567.37,1,Champions
+CUST0634,154,7,294.67,0,Hibernating
+CUST0635,9,29,3817.71,1,Champions
+CUST0636,309,5,301.34,0,Hibernating
+CUST0637,401,2,161.25,0,Hibernating
+CUST0638,42,12,713.3,2,Loyal Customers
+CUST0639,269,6,291.9,0,Hibernating
+CUST0640,43,2,62.18,3,New / Promising
+CUST0641,224,2,50.37,0,Hibernating
+CUST0642,39,2,69.41,3,New / Promising
+CUST0643,17,33,5116.0,1,Champions
+CUST0644,15,27,3690.33,1,Champions
+CUST0645,150,2,116.77,0,Hibernating
+CUST0646,42,1,67.22,3,New / Promising
+CUST0647,25,1,42.63,3,New / Promising
+CUST0648,282,2,192.6,0,Hibernating
+CUST0649,318,4,133.59,0,Hibernating
+CUST0650,190,5,213.55,0,Hibernating
+CUST0651,154,3,106.91,0,Hibernating
+CUST0652,49,14,791.94,2,Loyal Customers
+CUST0653,28,1,12.59,3,New / Promising
+CUST0654,8,12,613.38,2,Loyal Customers
+CUST0655,43,7,341.01,2,Loyal Customers
+CUST0656,313,4,211.56,0,Hibernating
+CUST0657,17,4,272.94,2,Loyal Customers
+CUST0658,30,8,411.33,2,Loyal Customers
+CUST0659,7,22,3235.95,1,Champions
+CUST0660,221,6,366.76,0,Hibernating
+CUST0661,6,17,1008.64,1,Champions
+CUST0662,14,26,3580.73,1,Champions
+CUST0663,343,9,506.67,0,Hibernating
+CUST0664,21,12,598.27,2,Loyal Customers
+CUST0665,15,10,594.87,2,Loyal Customers
+CUST0666,302,6,261.39,0,Hibernating
+CUST0667,354,2,139.27,0,Hibernating
+CUST0668,54,9,599.34,2,Loyal Customers
+CUST0669,192,3,128.75,0,Hibernating
+CUST0670,297,4,224.87,0,Hibernating
+CUST0671,5,25,3305.97,1,Champions
+CUST0672,23,2,43.17,3,New / Promising
+CUST0673,182,3,146.9,0,Hibernating
+CUST0674,54,11,554.09,2,Loyal Customers
+CUST0675,347,7,333.27,0,Hibernating
+CUST0676,42,8,563.13,2,Loyal Customers
+CUST0677,57,6,273.34,2,Loyal Customers
+CUST0678,392,1,45.16,0,Hibernating
+CUST0679,7,20,2499.12,1,Champions
+CUST0680,51,12,567.86,2,Loyal Customers
+CUST0681,58,9,570.88,2,Loyal Customers
+CUST0682,42,1,36.27,3,New / Promising
+CUST0683,52,11,653.6,2,Loyal Customers
+CUST0684,50,13,770.59,2,Loyal Customers
+CUST0685,6,12,797.94,2,Loyal Customers
+CUST0686,17,2,133.93,3,New / Promising
+CUST0687,4,30,4114.1,1,Champions
+CUST0688,197,3,164.49,0,Hibernating
+CUST0689,180,8,423.38,0,Hibernating
+CUST0690,14,1,57.45,3,New / Promising
+CUST0691,45,11,605.54,2,Loyal Customers
+CUST0692,243,3,116.35,0,Hibernating
+CUST0693,54,8,369.38,2,Loyal Customers
+CUST0694,276,2,193.42,0,Hibernating
+CUST0695,19,1,37.48,3,New / Promising
+CUST0696,46,12,610.07,2,Loyal Customers
+CUST0697,39,10,579.09,2,Loyal Customers
+CUST0698,19,1,19.94,3,New / Promising
+CUST0699,387,4,201.77,0,Hibernating
+CUST0700,50,6,339.5,2,Loyal Customers
+CUST0701,212,4,247.71,0,Hibernating
+CUST0702,218,4,205.48,0,Hibernating
+CUST0703,41,4,192.55,2,Loyal Customers
+CUST0704,227,7,251.52,0,Hibernating
+CUST0705,13,30,4265.92,1,Champions
+CUST0706,54,9,517.92,2,Loyal Customers
+CUST0707,332,2,126.64,0,Hibernating
+CUST0708,367,4,103.8,0,Hibernating
+CUST0709,31,13,618.66,2,Loyal Customers
+CUST0710,34,7,403.4,2,Loyal Customers
+CUST0711,32,7,494.39,2,Loyal Customers
+CUST0712,18,13,848.21,2,Loyal Customers
+CUST0713,13,14,948.74,2,Loyal Customers
+CUST0714,12,20,3515.92,1,Champions
+CUST0715,37,1,29.58,3,New / Promising
+CUST0716,16,1,83.91,3,New / Promising
+CUST0717,28,9,508.37,2,Loyal Customers
+CUST0718,214,7,476.92,0,Hibernating
+CUST0719,33,7,422.97,2,Loyal Customers
+CUST0720,264,3,117.53,0,Hibernating
+CUST0721,316,4,219.87,0,Hibernating
+CUST0722,367,4,189.33,0,Hibernating
+CUST0723,168,3,203.06,0,Hibernating
+CUST0724,15,1,89.92,3,New / Promising
+CUST0725,6,34,4839.14,1,Champions
+CUST0726,3,2,54.24,3,New / Promising
+CUST0727,190,6,354.87,0,Hibernating
+CUST0728,8,6,378.74,2,Loyal Customers
+CUST0729,36,12,609.12,2,Loyal Customers
+CUST0730,254,2,83.03,0,Hibernating
+CUST0731,9,23,2779.15,1,Champions
+CUST0732,374,6,291.78,0,Hibernating
+CUST0733,18,14,907.15,2,Loyal Customers
+CUST0734,57,15,930.24,2,Loyal Customers
+CUST0735,6,27,4211.04,1,Champions
+CUST0736,26,15,967.56,2,Loyal Customers
+CUST0737,209,4,201.73,0,Hibernating
+CUST0738,14,9,492.34,2,Loyal Customers
+CUST0739,277,4,179.55,0,Hibernating
+CUST0740,27,12,623.03,2,Loyal Customers
+CUST0741,157,6,219.47,0,Hibernating
+CUST0742,25,9,554.56,2,Loyal Customers
+CUST0743,4,1,80.78,3,New / Promising
+CUST0744,156,3,57.87,0,Hibernating
+CUST0745,11,28,3769.06,1,Champions
+CUST0746,19,1,42.74,3,New / Promising
+CUST0747,26,1,42.53,3,New / Promising
+CUST0748,3,20,3001.28,1,Champions
+CUST0749,12,8,485.77,2,Loyal Customers
+CUST0750,6,12,895.53,2,Loyal Customers
+CUST0751,378,1,39.8,0,Hibernating
+CUST0752,272,12,604.99,0,Hibernating
+CUST0753,47,12,759.77,2,Loyal Customers
+CUST0754,41,1,66.52,3,New / Promising
+CUST0755,15,2,98.2,3,New / Promising
+CUST0756,336,7,268.88,0,Hibernating
+CUST0757,10,1,51.49,3,New / Promising
+CUST0758,49,14,870.13,2,Loyal Customers
+CUST0759,54,8,618.07,2,Loyal Customers
+CUST0760,14,1,18.68,3,New / Promising
+CUST0761,5,28,3980.66,1,Champions
+CUST0762,9,1,97.41,3,New / Promising
+CUST0763,43,16,999.21,2,Loyal Customers
+CUST0764,57,17,1068.22,2,Loyal Customers
+CUST0765,21,1,28.18,3,New / Promising
+CUST0766,29,1,78.1,3,New / Promising
+CUST0767,13,30,4986.13,1,Champions
+CUST0768,42,10,607.61,2,Loyal Customers
+CUST0769,31,13,708.14,2,Loyal Customers
+CUST0770,8,27,3848.71,1,Champions
+CUST0771,41,1,15.82,3,New / Promising
+CUST0772,39,7,602.82,2,Loyal Customers
+CUST0773,13,1,20.32,3,New / Promising
+CUST0774,322,4,183.95,0,Hibernating
+CUST0775,18,8,448.11,2,Loyal Customers
+CUST0776,16,25,3274.54,1,Champions
+CUST0777,34,1,21.38,3,New / Promising
+CUST0778,10,29,3822.84,1,Champions
+CUST0779,25,1,31.72,3,New / Promising
+CUST0780,261,4,236.54,0,Hibernating
+CUST0781,157,4,219.08,0,Hibernating
+CUST0782,16,7,280.55,2,Loyal Customers
+CUST0783,410,3,177.68,0,Hibernating
+CUST0784,177,4,131.75,0,Hibernating
+CUST0785,279,3,200.65,0,Hibernating
+CUST0786,375,5,226.44,0,Hibernating
+CUST0787,34,9,669.64,2,Loyal Customers
+CUST0788,18,2,113.74,3,New / Promising
+CUST0789,151,1,23.39,3,New / Promising
+CUST0790,28,2,102.6,3,New / Promising
+CUST0791,44,1,83.45,3,New / Promising
+CUST0792,198,3,99.74,0,Hibernating
+CUST0793,12,24,2874.15,1,Champions
+CUST0794,52,14,821.37,2,Loyal Customers
+CUST0795,11,17,927.94,2,Loyal Customers
+CUST0796,276,6,264.5,0,Hibernating
+CUST0797,363,6,242.5,0,Hibernating
+CUST0798,201,2,61.39,0,Hibernating
+CUST0799,268,2,61.27,0,Hibernating
+CUST0800,159,4,179.89,0,Hibernating
+CUST0801,41,9,486.78,2,Loyal Customers
+CUST0802,333,3,165.44,0,Hibernating
+CUST0803,169,6,353.17,0,Hibernating
+CUST0804,178,5,117.51,0,Hibernating
+CUST0805,44,1,49.39,3,New / Promising
+CUST0806,255,6,327.71,0,Hibernating
+CUST0807,8,19,2270.35,1,Champions
+CUST0808,403,7,273.18,0,Hibernating
+CUST0809,159,7,340.22,0,Hibernating
+CUST0810,237,3,182.1,0,Hibernating
+CUST0811,16,15,1041.76,2,Loyal Customers
+CUST0812,20,12,816.06,2,Loyal Customers
+CUST0813,33,2,28.98,3,New / Promising
+CUST0814,248,2,102.55,0,Hibernating
+CUST0815,348,8,496.8,0,Hibernating
+CUST0816,48,8,439.59,2,Loyal Customers
+CUST0817,190,4,191.41,0,Hibernating
+CUST0818,35,12,825.03,2,Loyal Customers
+CUST0819,28,5,285.77,2,Loyal Customers
+CUST0820,373,4,211.67,0,Hibernating
+CUST0821,167,6,232.05,0,Hibernating
+CUST0822,5,16,2294.73,1,Champions
+CUST0823,11,1,56.05,3,New / Promising
+CUST0824,45,12,636.38,2,Loyal Customers
+CUST0825,275,2,77.5,0,Hibernating
+CUST0826,43,1,67.44,3,New / Promising
+CUST0827,15,1,52.94,3,New / Promising
+CUST0828,2,29,4237.62,1,Champions
+CUST0829,188,2,102.6,0,Hibernating
+CUST0830,151,2,69.87,0,Hibernating
+CUST0831,30,11,836.82,2,Loyal Customers
+CUST0832,17,9,439.82,2,Loyal Customers
+CUST0833,36,1,66.68,3,New / Promising
+CUST0834,26,5,387.31,2,Loyal Customers
+CUST0835,158,6,333.72,0,Hibernating
+CUST0836,3,29,4102.04,1,Champions
+CUST0837,363,3,115.03,0,Hibernating
+CUST0838,58,10,588.83,2,Loyal Customers
+CUST0839,58,10,580.22,2,Loyal Customers
+CUST0840,17,6,310.65,2,Loyal Customers
+CUST0841,40,8,419.99,2,Loyal Customers
+CUST0842,335,5,231.16,0,Hibernating
+CUST0843,16,11,745.54,2,Loyal Customers
+CUST0844,32,12,638.1,2,Loyal Customers
+CUST0845,7,31,3909.43,1,Champions
+CUST0846,31,2,158.24,3,New / Promising
+CUST0847,8,1,14.41,3,New / Promising
+CUST0848,194,4,183.97,0,Hibernating
+CUST0849,25,2,122.36,3,New / Promising
+CUST0850,265,2,142.11,0,Hibernating
+CUST0851,256,4,183.91,0,Hibernating
+CUST0852,18,9,435.09,2,Loyal Customers
+CUST0853,46,10,415.93,2,Loyal Customers
+CUST0854,1,26,3849.33,1,Champions
+CUST0855,31,13,692.49,2,Loyal Customers
+CUST0856,418,4,153.62,0,Hibernating
+CUST0857,42,6,341.19,2,Loyal Customers
+CUST0858,331,5,246.64,0,Hibernating
+CUST0859,4,25,3755.62,1,Champions
+CUST0860,43,8,512.73,2,Loyal Customers
+CUST0861,7,20,2812.65,1,Champions
+CUST0862,43,1,42.95,3,New / Promising
+CUST0863,31,6,346.9,2,Loyal Customers
+CUST0864,26,10,587.28,2,Loyal Customers
+CUST0865,47,9,621.52,2,Loyal Customers
+CUST0866,16,29,3887.99,1,Champions
+CUST0867,19,1,95.59,3,New / Promising
+CUST0868,186,2,75.87,0,Hibernating
+CUST0869,41,11,596.84,2,Loyal Customers
+CUST0870,342,6,199.06,0,Hibernating
+CUST0871,300,4,282.34,0,Hibernating
+CUST0872,3,29,4465.21,1,Champions
+CUST0873,29,11,690.57,2,Loyal Customers
+CUST0874,323,1,38.87,0,Hibernating
+CUST0875,3,24,2898.6,1,Champions
+CUST0876,18,1,42.35,3,New / Promising
+CUST0877,285,7,367.56,0,Hibernating
+CUST0878,308,3,163.48,0,Hibernating
+CUST0879,39,12,593.25,2,Loyal Customers
+CUST0880,37,1,24.74,3,New / Promising
+CUST0881,28,1,51.86,3,New / Promising
+CUST0882,58,8,620.95,2,Loyal Customers
+CUST0883,10,26,4390.85,1,Champions
+CUST0884,286,5,323.13,0,Hibernating
+CUST0885,263,8,372.03,0,Hibernating
+CUST0886,391,5,247.65,0,Hibernating
+CUST0887,49,13,673.87,2,Loyal Customers
+CUST0888,156,4,201.36,0,Hibernating
+CUST0889,246,5,237.23,0,Hibernating
+CUST0890,3,22,2611.36,1,Champions
+CUST0891,213,6,278.25,0,Hibernating
+CUST0892,228,4,295.47,0,Hibernating
+CUST0893,33,3,124.95,3,New / Promising
+CUST0894,7,25,3635.95,1,Champions
+CUST0895,392,4,281.75,0,Hibernating
+CUST0896,30,8,378.11,2,Loyal Customers
+CUST0897,277,4,273.0,0,Hibernating
+CUST0898,205,5,222.44,0,Hibernating
+CUST0899,389,7,369.89,0,Hibernating
+CUST0900,1,1,42.74,3,New / Promising
+CUST0901,208,5,241.16,0,Hibernating
+CUST0902,166,2,58.95,0,Hibernating
+CUST0903,6,13,809.58,2,Loyal Customers
+CUST0904,308,4,196.61,0,Hibernating
+CUST0905,16,19,2605.33,1,Champions
+CUST0906,22,1,35.96,3,New / Promising
+CUST0907,40,6,437.28,2,Loyal Customers
+CUST0908,194,2,116.28,0,Hibernating
+CUST0909,169,8,473.06,0,Hibernating
+CUST0910,25,8,566.18,2,Loyal Customers
+CUST0911,17,21,3063.73,1,Champions
+CUST0912,8,17,2015.39,1,Champions
+CUST0913,19,10,908.65,2,Loyal Customers
+CUST0914,254,2,84.05,0,Hibernating
+CUST0915,257,2,44.91,0,Hibernating
+CUST0916,39,13,710.54,2,Loyal Customers
+CUST0917,19,30,4833.2,1,Champions
+CUST0918,28,1,37.46,3,New / Promising
+CUST0919,13,24,3860.19,1,Champions
+CUST0920,57,12,802.5,2,Loyal Customers
+CUST0921,375,5,171.66,0,Hibernating
+CUST0922,300,4,263.36,0,Hibernating
+CUST0923,323,4,144.47,0,Hibernating
+CUST0924,326,6,274.29,0,Hibernating
+CUST0925,378,1,39.59,0,Hibernating
+CUST0926,23,1,72.54,3,New / Promising
+CUST0927,271,3,153.81,0,Hibernating
+CUST0928,47,4,228.57,2,Loyal Customers
+CUST0929,8,7,328.59,2,Loyal Customers
+CUST0930,18,32,4358.72,1,Champions
+CUST0931,31,1,25.1,3,New / Promising
+CUST0932,9,8,393.44,2,Loyal Customers
+CUST0933,369,7,348.87,0,Hibernating
+CUST0934,23,11,648.13,2,Loyal Customers
+CUST0935,316,6,348.97,0,Hibernating
+CUST0936,250,3,130.4,0,Hibernating
+CUST0937,208,4,226.69,0,Hibernating
+CUST0938,153,4,259.76,0,Hibernating
+CUST0939,397,5,213.72,0,Hibernating
+CUST0940,11,27,3802.67,1,Champions
+CUST0941,285,3,159.16,0,Hibernating
+CUST0942,6,3,113.73,3,New / Promising
+CUST0943,49,5,341.24,2,Loyal Customers
+CUST0944,23,2,113.57,3,New / Promising
+CUST0945,195,3,101.06,0,Hibernating
+CUST0946,30,3,133.17,3,New / Promising
+CUST0947,13,1,32.04,3,New / Promising
+CUST0948,164,2,97.31,0,Hibernating
+CUST0949,202,1,29.39,3,New / Promising
+CUST0950,59,6,271.94,2,Loyal Customers
+CUST0951,10,1,53.68,3,New / Promising
+CUST0952,312,3,102.81,0,Hibernating
+CUST0953,8,4,186.27,2,Loyal Customers
+CUST0954,21,6,263.81,2,Loyal Customers
+CUST0955,285,3,99.26,0,Hibernating
+CUST0956,19,1,48.66,3,New / Promising
+CUST0957,25,12,678.32,2,Loyal Customers
+CUST0958,15,22,3130.63,1,Champions
+CUST0959,307,2,66.06,0,Hibernating
+CUST0960,237,2,66.2,0,Hibernating
+CUST0961,5,19,1935.93,1,Champions
+CUST0962,376,6,555.57,0,Hibernating
+CUST0963,59,16,805.84,2,Loyal Customers
+CUST0964,390,4,168.77,0,Hibernating
+CUST0965,31,9,702.66,2,Loyal Customers
+CUST0966,9,1,84.77,3,New / Promising
+CUST0967,48,13,689.87,2,Loyal Customers
+CUST0968,234,5,190.79,0,Hibernating
+CUST0969,18,30,3816.81,1,Champions
+CUST0970,407,2,116.42,0,Hibernating
+CUST0971,327,3,146.09,0,Hibernating
+CUST0972,292,2,161.99,0,Hibernating
+CUST0973,4,20,2967.2,1,Champions
+CUST0974,23,6,458.72,2,Loyal Customers
+CUST0975,43,1,20.6,3,New / Promising
+CUST0976,35,7,481.92,2,Loyal Customers
+CUST0977,7,28,4602.43,1,Champions
+CUST0978,51,10,654.67,2,Loyal Customers
+CUST0979,11,15,867.07,2,Loyal Customers
+CUST0980,415,5,257.39,0,Hibernating
+CUST0981,47,9,570.92,2,Loyal Customers
+CUST0982,205,2,72.24,0,Hibernating
+CUST0983,14,6,378.48,2,Loyal Customers
+CUST0984,326,4,144.42,0,Hibernating
+CUST0985,314,5,144.01,0,Hibernating
+CUST0986,10,10,478.98,2,Loyal Customers
+CUST0987,11,24,3156.29,1,Champions
+CUST0988,324,5,217.74,0,Hibernating
+CUST0989,367,7,277.98,0,Hibernating
+CUST0990,27,1,62.55,3,New / Promising
+CUST0991,22,18,911.58,2,Loyal Customers
+CUST0992,29,12,654.01,2,Loyal Customers
+CUST0993,150,4,294.35,0,Hibernating
+CUST0994,407,6,259.06,0,Hibernating
+CUST0995,382,6,285.81,0,Hibernating
+CUST0996,35,8,588.27,2,Loyal Customers
+CUST0997,34,16,1040.5,2,Loyal Customers
+CUST0998,5,8,463.46,2,Loyal Customers
+CUST0999,16,14,819.63,2,Loyal Customers
+CUST1000,168,2,76.36,0,Hibernating
+CUST1001,21,1,53.55,3,New / Promising
+CUST1002,13,1,35.62,3,New / Promising
+CUST1003,286,6,241.17,0,Hibernating
+CUST1004,15,1,28.68,3,New / Promising
+CUST1005,23,10,477.92,2,Loyal Customers
+CUST1006,345,2,66.88,0,Hibernating
+CUST1007,305,6,362.35,0,Hibernating
+CUST1008,29,10,653.34,2,Loyal Customers
+CUST1009,10,33,4385.49,1,Champions
+CUST1010,41,18,1177.99,2,Loyal Customers
+CUST1011,270,2,69.98,0,Hibernating
+CUST1012,15,2,72.57,3,New / Promising
+CUST1013,9,1,15.63,3,New / Promising
+CUST1014,31,2,54.06,3,New / Promising
+CUST1015,240,4,140.96,0,Hibernating
+CUST1016,184,5,296.1,0,Hibernating
+CUST1017,15,19,2926.55,1,Champions
+CUST1018,15,15,1041.36,2,Loyal Customers
+CUST1019,40,4,310.5,2,Loyal Customers
+CUST1020,23,1,63.25,3,New / Promising
+CUST1021,317,3,167.66,0,Hibernating
+CUST1022,180,6,355.9,0,Hibernating
+CUST1023,26,10,497.42,2,Loyal Customers
+CUST1024,43,4,120.68,3,New / Promising
+CUST1025,204,7,394.69,0,Hibernating
+CUST1026,407,3,94.71,0,Hibernating
+CUST1027,51,11,592.2,2,Loyal Customers
+CUST1028,161,2,97.28,0,Hibernating
+CUST1029,13,26,2931.08,1,Champions
+CUST1030,13,5,355.65,2,Loyal Customers
+CUST1031,173,2,140.84,0,Hibernating
+CUST1032,257,4,96.57,0,Hibernating
+CUST1033,56,12,746.73,2,Loyal Customers
+CUST1034,165,3,151.83,0,Hibernating
+CUST1035,57,5,287.62,2,Loyal Customers
+CUST1036,26,11,511.2,2,Loyal Customers
+CUST1037,315,5,261.5,0,Hibernating
+CUST1038,7,4,211.18,2,Loyal Customers
+CUST1039,303,7,360.34,0,Hibernating
+CUST1040,19,11,660.4,2,Loyal Customers
+CUST1041,59,14,978.94,2,Loyal Customers
+CUST1042,12,22,3584.14,1,Champions
+CUST1043,360,3,226.44,0,Hibernating
+CUST1044,29,1,30.89,3,New / Promising
+CUST1045,50,15,936.67,2,Loyal Customers
+CUST1046,14,3,109.63,3,New / Promising
+CUST1047,200,2,151.81,0,Hibernating
+CUST1048,57,3,193.96,0,Hibernating
+CUST1049,17,11,632.87,2,Loyal Customers
+CUST1050,19,8,321.12,2,Loyal Customers
+CUST1051,12,9,577.61,2,Loyal Customers
+CUST1052,39,12,783.62,2,Loyal Customers
+CUST1053,53,6,256.94,2,Loyal Customers
+CUST1054,12,1,16.89,3,New / Promising
+CUST1055,47,8,662.97,2,Loyal Customers
+CUST1056,43,1,16.39,3,New / Promising
+CUST1057,10,13,764.03,2,Loyal Customers
+CUST1058,44,13,761.33,2,Loyal Customers
+CUST1059,14,30,4543.8,1,Champions
+CUST1060,207,3,173.65,0,Hibernating
+CUST1061,28,1,37.62,3,New / Promising
+CUST1062,32,1,38.51,3,New / Promising
+CUST1063,385,3,95.5,0,Hibernating
+CUST1064,11,2,61.92,3,New / Promising
+CUST1065,169,1,20.35,3,New / Promising
+CUST1066,379,1,32.68,0,Hibernating
+CUST1067,15,1,85.93,3,New / Promising
+CUST1068,33,5,263.41,2,Loyal Customers
+CUST1069,26,1,54.09,3,New / Promising
+CUST1070,195,3,192.27,0,Hibernating
+CUST1071,6,20,3096.51,1,Champions
+CUST1072,8,1,4.99,3,New / Promising
+CUST1073,359,8,546.47,0,Hibernating
+CUST1074,26,7,382.61,2,Loyal Customers
+CUST1075,397,7,425.63,0,Hibernating
+CUST1076,39,1,28.25,3,New / Promising
+CUST1077,42,5,358.8,2,Loyal Customers
+CUST1078,40,8,431.0,2,Loyal Customers
+CUST1079,48,9,382.44,2,Loyal Customers
+CUST1080,53,10,591.96,2,Loyal Customers
+CUST1081,354,5,284.29,0,Hibernating
+CUST1082,59,7,514.86,2,Loyal Customers
+CUST1083,39,3,97.52,3,New / Promising
+CUST1084,386,4,215.56,0,Hibernating
+CUST1085,29,17,721.13,2,Loyal Customers
+CUST1086,25,1,64.06,3,New / Promising
+CUST1087,11,1,51.64,3,New / Promising
+CUST1088,380,5,179.7,0,Hibernating
+CUST1089,212,4,220.38,0,Hibernating
+CUST1090,54,13,806.89,2,Loyal Customers
+CUST1091,44,1,31.67,3,New / Promising
+CUST1092,411,2,31.43,0,Hibernating
+CUST1093,7,7,484.94,2,Loyal Customers
+CUST1094,7,28,4309.35,1,Champions
+CUST1095,55,9,580.02,2,Loyal Customers
+CUST1096,17,10,526.48,2,Loyal Customers
+CUST1097,50,13,661.01,2,Loyal Customers
+CUST1098,291,4,197.19,0,Hibernating
+CUST1099,245,6,238.43,0,Hibernating
+CUST1100,23,1,56.37,3,New / Promising
+CUST1101,345,6,284.79,0,Hibernating
+CUST1102,194,4,182.1,0,Hibernating
+CUST1103,18,27,3468.89,1,Champions
+CUST1104,31,12,808.47,2,Loyal Customers
+CUST1105,406,5,248.21,0,Hibernating
+CUST1106,6,30,4039.11,1,Champions
+CUST1107,17,2,50.96,3,New / Promising
+CUST1108,28,6,282.14,2,Loyal Customers
+CUST1109,48,9,572.67,2,Loyal Customers
+CUST1110,36,1,69.89,3,New / Promising
+CUST1111,415,7,377.33,0,Hibernating
+CUST1112,47,15,940.13,2,Loyal Customers
+CUST1113,223,4,221.74,0,Hibernating
+CUST1114,25,6,326.85,2,Loyal Customers
+CUST1115,30,1,36.33,3,New / Promising
+CUST1116,362,1,103.69,0,Hibernating
+CUST1117,200,3,66.19,0,Hibernating
+CUST1118,7,26,4171.57,1,Champions
+CUST1119,3,1,55.69,3,New / Promising
+CUST1120,369,4,251.67,0,Hibernating
+CUST1121,54,6,308.77,2,Loyal Customers
+CUST1122,240,2,122.82,0,Hibernating
+CUST1123,3,2,105.88,3,New / Promising
+CUST1124,36,12,667.0,2,Loyal Customers
+CUST1125,40,8,524.61,2,Loyal Customers
+CUST1126,396,1,83.93,0,Hibernating
+CUST1127,39,3,132.17,3,New / Promising
+CUST1128,7,12,563.41,2,Loyal Customers
+CUST1129,184,4,174.99,0,Hibernating
+CUST1130,36,11,629.39,2,Loyal Customers
+CUST1131,20,7,365.0,2,Loyal Customers
+CUST1132,22,1,46.15,3,New / Promising
+CUST1133,17,9,458.25,2,Loyal Customers
+CUST1134,23,1,47.27,3,New / Promising
+CUST1135,339,2,123.93,0,Hibernating
+CUST1136,21,11,746.69,2,Loyal Customers
+CUST1137,15,1,59.19,3,New / Promising
+CUST1138,1,4,244.8,2,Loyal Customers
+CUST1139,34,14,843.58,2,Loyal Customers
+CUST1140,15,11,672.01,2,Loyal Customers
+CUST1141,11,32,4468.26,1,Champions
+CUST1142,31,9,519.91,2,Loyal Customers
+CUST1143,10,10,705.47,2,Loyal Customers
+CUST1144,395,3,183.45,0,Hibernating
+CUST1145,237,1,23.27,3,New / Promising
+CUST1146,44,9,642.67,2,Loyal Customers
+CUST1147,36,10,538.61,2,Loyal Customers
+CUST1148,7,5,198.73,2,Loyal Customers
+CUST1149,52,10,434.74,2,Loyal Customers
+CUST1150,9,4,249.61,2,Loyal Customers
+CUST1151,12,13,684.29,2,Loyal Customers
+CUST1152,348,2,52.69,0,Hibernating
+CUST1153,6,10,540.91,2,Loyal Customers
+CUST1154,334,6,308.02,0,Hibernating
+CUST1155,34,14,949.62,2,Loyal Customers
+CUST1156,249,7,418.44,0,Hibernating
+CUST1157,2,27,3639.96,1,Champions
+CUST1158,394,5,348.63,0,Hibernating
+CUST1159,15,1,33.33,3,New / Promising
+CUST1160,300,3,92.02,0,Hibernating
+CUST1161,30,1,58.47,3,New / Promising
+CUST1162,7,8,665.35,2,Loyal Customers
+CUST1163,250,8,364.74,0,Hibernating
+CUST1164,359,4,177.06,0,Hibernating
+CUST1165,14,2,83.34,3,New / Promising
+CUST1166,59,16,904.31,2,Loyal Customers
+CUST1167,32,8,471.58,2,Loyal Customers
+CUST1168,35,6,229.31,2,Loyal Customers
+CUST1169,349,5,205.45,0,Hibernating
+CUST1170,382,3,180.82,0,Hibernating
+CUST1171,10,14,832.52,2,Loyal Customers
+CUST1172,6,29,5155.84,1,Champions
+CUST1173,403,7,264.61,0,Hibernating
+CUST1174,153,5,245.39,0,Hibernating
+CUST1175,7,2,95.07,3,New / Promising
+CUST1176,7,10,419.56,2,Loyal Customers
+CUST1177,32,8,630.56,2,Loyal Customers
+CUST1178,35,15,982.44,2,Loyal Customers
+CUST1179,51,12,651.31,2,Loyal Customers
+CUST1180,6,13,720.37,2,Loyal Customers
+CUST1181,15,13,827.69,2,Loyal Customers
+CUST1182,43,11,652.28,2,Loyal Customers
+CUST1183,6,11,709.3,2,Loyal Customers
+CUST1184,343,4,208.73,0,Hibernating
+CUST1185,212,4,164.17,0,Hibernating
+CUST1186,5,27,4092.21,1,Champions
+CUST1187,3,26,3019.16,1,Champions
+CUST1188,31,6,416.02,2,Loyal Customers
+CUST1189,54,9,456.21,2,Loyal Customers
+CUST1190,31,1,61.01,3,New / Promising
+CUST1191,56,14,1057.33,2,Loyal Customers
+CUST1192,21,9,513.74,2,Loyal Customers
+CUST1193,186,4,192.99,0,Hibernating
+CUST1194,166,4,231.91,0,Hibernating
+CUST1195,276,1,80.66,0,Hibernating
+CUST1196,33,15,940.78,2,Loyal Customers
+CUST1197,40,6,465.38,2,Loyal Customers
+CUST1198,22,19,1162.95,2,Loyal Customers
+CUST1199,281,2,173.59,0,Hibernating
+CUST1200,33,9,496.98,2,Loyal Customers

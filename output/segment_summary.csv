@@ -1,0 +1,5 @@
+segment,customers,avg_recency_days,avg_orders,avg_spend,total_revenue,revenue_share_pct
+Champions,143,9.7,25.3,3498.7,500316.4,58.4
+Loyal Customers,428,32.2,10.1,600.6,257057.9,30.0
+Hibernating,419,284.1,4.1,206.3,86458.0,10.1
+New / Promising,210,26.7,1.4,61.5,12908.9,1.5
